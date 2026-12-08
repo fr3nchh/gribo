@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gribo</title>
+<meta name="claude:search" content="Site d'un jeune studio créatif façon fanzine imprimé en risographie : papier grainé, encres rose et bleue qui se chevauchent, annotations manuscrites, travaux scotchés. On y lit la liste des prestations et leurs prix comme un menu, on voit des exemples de logos et affiches, et on prépare une demande de devis sur un ticket à copier. Autres noms : portfolio de graphiste, zine, affiche risograph, page de freelance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=DM+Mono:wght@400;500&family=Reenie+Beanie&display=swap" rel="stylesheet">
+<style>
+/* Plan : une feuille de fanzine riso. Papier crème grainé, deux encres (rose fluo, bleu riso) qui se superposent en multiply, titres ultra-condensés, notes au feutre. Un seul thème, volontairement. */
+:root{--paper:#efe8d8;--ink:#1d2a8c;--pink:#ff4fa3;--yel:#ffd43b;--soft:#5c5a6e;--d:'Archivo',Impact,sans-serif;--m:'DM Mono',ui-monospace,monospace;--h:'Reenie Beanie',cursive;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:400 15px/1.6 var(--m);background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .18 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");overflow-x:hidden}
+h1,h2,h3{font-family:var(--d);font-stretch:62%;font-weight:900;text-transform:uppercase;line-height:.86;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px dashed var(--pink);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.hand{font-family:var(--h);font-size:28px;line-height:1;color:var(--pink);font-weight:400;text-transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{border-bottom:3px solid var(--ink);padding:14px 0 10px}
+.mast .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.mast b{font:900 22px var(--d);font-stretch:75%;letter-spacing:0}
+.mast nav{display:flex;gap:18px}
+.mast nav a{text-decoration:none;border-bottom:2px solid transparent}
+.mast nav a:hover{border-color:var(--pink)}
+@media(max-width:600px){.mast .issue{display:none}}
+</style>
+<header class="mast">
+  <div class="wrap">
+    <b>Gribo</b>
+    <span class="issue">N°01 · Hiver 2026 · Fait main</span>
+    <nav><a href="#menu">Tarifs</a><a href="#mur">Travaux</a><a href="#ticket">Devis</a><a href="mailto:contact@gribo.fr">Contact</a></nav>
+  </div>
+</header>
+
+<style>
+.hero{padding:36px 0 30px;position:relative}
+.title{font-size:clamp(110px,36vw,380px);position:relative;display:block;color:var(--ink);mix-blend-mode:multiply}
+.title .l{display:block;position:relative}
+.title .l::before{content:attr(data-t);position:absolute;left:.035em;top:.03em;color:var(--pink);z-index:-1;mix-blend-mode:multiply}
+.title .l2{padding-left:.3em}
+.circle{position:absolute;left:46%;top:44%;width:60%;max-width:560px;pointer-events:none;overflow:visible}
+.circle path{stroke-dasharray:1400;stroke-dashoffset:0;animation:scribble 1.3s .3s cubic-bezier(.6,0,.3,1) both}
+@keyframes scribble{from{stroke-dashoffset:1400}}
+.note1{position:absolute;right:2%;top:14px;transform:rotate(6deg);max-width:200px;text-align:right}
+.note1 svg{display:block;margin:4px 0 0 auto;width:70px}
+.intro{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:28px;margin-top:24px;align-items:end}
+.intro p{margin:0;font-size:17px;max-width:42ch}
+.intro p mark{background:linear-gradient(transparent 55%,var(--yel) 55%);color:inherit;padding:0 2px}
+.go{justify-self:start;display:inline-block;font:900 22px var(--d);font-stretch:75%;text-transform:uppercase;text-decoration:none;background:var(--ink);color:var(--paper);padding:14px 22px 12px;box-shadow:6px 6px 0 var(--pink);transition:transform .15s,box-shadow .15s}
+.go:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 var(--pink)}
+.go:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--pink)}
+@media(max-width:600px){.note1{position:static;transform:rotate(-3deg);text-align:left;margin-bottom:8px}.note1 svg{display:none}}
+</style>
+<section class="hero">
+  <div class="wrap" style="position:relative">
+    <div class="note1 hand">logos, affiches, sites, réseaux… tout fait à la main
+      <svg viewBox="0 0 80 60" aria-hidden="true"><path d="M70 4C60 30 40 44 10 50M10 50l12-12M10 50l16 4" fill="none" stroke="#ff4fa3" stroke-width="3" stroke-linecap="round"/></svg>
+    </div>
+    <h1 class="title" aria-label="Gribo">
+      <span class="l" data-t="Gribo.">Gribo.</span>
+      <span class="l l2 hand" style="font-size:.22em;color:var(--pink);transform:rotate(-3deg);display:inline-block">studio de création</span>
+      <svg class="circle" viewBox="0 0 520 200" aria-hidden="true"><path d="M30 110C40 40 220 10 380 26c110 12 140 60 112 100-34 50-210 70-350 52C40 164 10 120 60 76c40-34 130-46 210-44" fill="none" stroke="#ffd43b" stroke-width="12" stroke-linecap="round" style="mix-blend-mode:multiply"/></svg>
+    </h1>
+    <div class="intro">
+      <p>Petit studio, grosses idées. Je dessine l'image des <mark>commerces, assos et créateurs</mark> qui en ont marre d'avoir l'air comme tout le monde. Pas de modèle tout fait : chaque projet part d'une feuille blanche.</p>
+      <a class="go" href="#ticket">Demander un devis ↘</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:70px 0 20px}
+.sh{display:flex;align-items:end;gap:16px;flex-wrap:wrap;border-bottom:3px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
+.sh h2{font-size:clamp(56px,13vw,124px);color:var(--ink);position:relative}
+.sh h2 span{color:var(--pink)}
+.sh .hand{transform:rotate(-4deg);margin-bottom:12px}
+.menu{list-style:none;margin:0;padding:0}
+.menu li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:baseline;padding:20px 0;border-bottom:1.5px dashed var(--ink);position:relative;transition:background .2s}
+.menu li:hover{background:color-mix(in srgb,var(--yel) 28%,transparent)}
+.menu h3{font-size:clamp(34px,6.5vw,54px);font-stretch:70%}
+.dots{border-bottom:3px dotted var(--ink);transform:translateY(-10px);min-width:20px}
+.price{font:900 clamp(28px,5vw,42px) var(--d);font-stretch:80%;white-space:nowrap}
+.price small{font:500 12px var(--m);text-transform:uppercase;letter-spacing:.05em;margin-left:4px}
+.desc{grid-column:1/-1;max-width:62ch;color:var(--soft);margin:2px 0 0}
+.menu .fav .tag{position:absolute;right:0;top:-12px;transform:rotate(4deg);background:var(--pink);color:var(--paper);font:400 24px var(--h);padding:2px 12px}
+</style>
+<section class="sec" id="menu">
+  <div class="wrap">
+    <div class="sh"><h2>La <span>carte</span></h2><span class="hand">prix de lancement, retouches comprises</span></div>
+    <ul class="menu">
+      <li><h3>Logo</h3><span class="dots"></span><span class="price">20 €<small>dès</small></span><p class="desc">1 à 5 propositions, dessinées pour toi. Livré en 48 h, PNG fond transparent, SVG en option.</p></li>
+      <li><h3>Affiche / flyer</h3><span class="dots"></span><span class="price">15 €<small>dès</small></span><p class="desc">Ouverture, promo, soirée, concert. Version écran et version prête à imprimer.</p></li>
+      <li class="fav"><span class="tag">le plus demandé !</span><h3>Site vitrine</h3><span class="dots"></span><span class="price">250 €<small>dès</small></span><p class="desc">1 page à 250 €, 3 à 5 pages à 450 €. Tes horaires, tes photos, ton contact, nickel sur téléphone. Modifs ensuite à 15 € l'une.</p></li>
+      <li><h3>Réseaux sociaux</h3><span class="dots"></span><span class="price">60 €<small>/mois</small></span><p class="desc">8 visuels par mois pour Instagram, TikTok ou Facebook. Gestion complète avec publication : 150 € par mois.</p></li>
+      <li><h3>Montage vidéo</h3><span class="dots"></span><span class="price">15 €<small>dès</small></span><p class="desc">Reels, TikTok, Shorts. Sous-titres et musique. Pack de 8 vidéos à 100 €.</p></li>
+      <li><h3>Pack lancement</h3><span class="dots"></span><span class="price">90 €<small>au lieu de 115</small></span><p class="desc">Logo en 3 propositions, 3 posts, photo de profil et bannière. Tout pour démarrer d'un coup.</p></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:34px 26px;padding:34px 4px 10px}
+.pin{position:relative;background:#fbf7ee;padding:14px 14px 10px;box-shadow:0 1px 0 rgba(0,0,0,.08),0 10px 18px -12px rgba(29,42,140,.45);transform:rotate(var(--r,0deg));transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
+.pin:hover{transform:rotate(0deg) scale(1.04);z-index:2}
+.pin::before{content:"";position:absolute;top:-12px;left:50%;width:84px;height:24px;margin-left:-42px;background:rgba(255,212,59,.7);transform:rotate(var(--t,-3deg));mix-blend-mode:multiply}
+.pin .art{aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
+.pin .art svg{width:82%;height:auto}
+.pin .art svg *{mix-blend-mode:multiply}
+.pin p{margin:8px 0 0;display:flex;justify-content:space-between;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.pin p b{font-weight:500}
+.demo{display:inline-block;margin-top:14px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--ink);padding:3px 10px}
+</style>
+<section class="sec" id="mur">
+  <div class="wrap">
+    <div class="sh"><h2>Le <span>mur</span></h2><span class="hand">quelques pistes de style</span></div>
+    <span class="demo">Exemples de démonstration, remplacés bientôt par mes projets clients</span>
+    <div class="wall">
+      <figure class="pin" style="--r:-3deg;margin:0"><div class="art" style="background:#ffe1ef"><svg viewBox="0 0 120 120" role="img" aria-label="Logo Café Nova"><circle cx="54" cy="62" r="36" fill="#ff4fa3"/><circle cx="68" cy="56" r="36" fill="#1d2a8c" opacity=".85"/><path d="M48 50h34v12a17 17 0 0 1-34 0z" fill="#efe8d8"/><path d="M82 54h5a6 6 0 0 1 0 12h-5" fill="none" stroke="#efe8d8" stroke-width="4"/></svg></div><p><b>Café Nova</b><span>logo</span></p></figure>
+      <figure class="pin" style="--r:2.5deg;--t:4deg;margin:0"><div class="art" style="background:#1d2a8c"><svg viewBox="0 0 90 120" role="img" aria-label="Affiche de concert"><circle cx="45" cy="44" r="28" fill="#ff4fa3"/><circle cx="52" cy="50" r="28" fill="#ffd43b"/><text x="45" y="96" text-anchor="middle" font-family="Archivo" font-stretch="62%" font-weight="900" font-size="22" fill="#efe8d8">LIVE</text><text x="45" y="110" text-anchor="middle" font-family="DM Mono" font-size="7" fill="#efe8d8">SAM 21H</text></svg></div><p><b>Live au Garage</b><span>affiche</span></p></figure>
+      <figure class="pin" style="--r:-1.5deg;--t:-6deg;margin:0"><div class="art" style="background:#fff4c4"><svg viewBox="0 0 120 120" role="img" aria-label="Logo Garage Kobe"><polygon points="60,14 100,36 100,82 60,104 20,82 20,36" fill="#1d2a8c"/><polygon points="66,20 106,42 106,88 66,110 26,88 26,42" fill="#ff4fa3" opacity=".8"/><circle cx="63" cy="62" r="16" fill="none" stroke="#efe8d8" stroke-width="7"/></svg></div><p><b>Garage Kobe</b><span>logo</span></p></figure>
+      <figure class="pin" style="--r:3.5deg;--t:2deg;margin:0"><div class="art" style="background:#efe8d8"><svg viewBox="0 0 120 120" role="img" aria-label="Posts Instagram"><rect x="12" y="12" width="46" height="46" fill="#ff4fa3"/><rect x="62" y="12" width="46" height="46" fill="#1d2a8c"/><rect x="12" y="62" width="46" height="46" fill="#ffd43b"/><rect x="62" y="62" width="46" height="46" fill="#ff4fa3"/><rect x="40" y="40" width="40" height="40" fill="#1d2a8c" opacity=".6"/><text x="35" y="40" text-anchor="middle" font-family="Archivo" font-stretch="62%" font-weight="900" font-size="16" fill="#efe8d8">-30%</text></svg></div><p><b>Luna Nails</b><span>posts insta</span></p></figure>
+      <figure class="pin" style="--r:-2deg;--t:5deg;margin:0"><div class="art" style="background:#ffe1ef"><svg viewBox="0 0 160 120" role="img" aria-label="Maquette de site vitrine"><rect x="10" y="14" width="140" height="92" fill="#efe8d8" stroke="#1d2a8c" stroke-width="3"/><rect x="10" y="14" width="140" height="14" fill="#1d2a8c"/><rect x="22" y="40" width="64" height="14" fill="#1d2a8c"/><rect x="22" y="60" width="50" height="5" fill="#1d2a8c" opacity=".5"/><rect x="22" y="70" width="40" height="5" fill="#1d2a8c" opacity=".5"/><rect x="22" y="84" width="36" height="12" fill="#ff4fa3"/><circle cx="118" cy="66" r="24" fill="#ffd43b"/><circle cx="110" cy="72" r="20" fill="#ff4fa3" opacity=".7"/></svg></div><p><b>Barbe &amp; Co</b><span>site vitrine</span></p></figure>
+      <figure class="pin" style="--r:2deg;--t:-2deg;margin:0"><div class="art" style="background:#1d2a8c"><svg viewBox="0 0 120 120" role="img" aria-label="Logo FitZone"><path d="M20 86l24-50 14 28 12-16 30 38z" fill="#ff4fa3"/><path d="M28 90l24-50 14 28 12-16 30 38z" fill="#ffd43b" opacity=".75"/></svg></div><p><b>FitZone</b><span>logo</span></p></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0;border-bottom:3px solid var(--ink)}
+.how div{padding:22px 18px 24px 0;border-right:1.5px dashed var(--ink)}
+.how div:last-child{border-right:0}
+@media(max-width:560px){.how div{border-right:0;border-bottom:1.5px dashed var(--ink)}}
+.how .hand{font-size:38px;color:var(--pink);display:block}
+.how b{display:block;font:900 30px var(--d);font-stretch:70%;text-transform:uppercase;margin:4px 0}
+.how span:last-child{color:var(--soft)}
+</style>
+<section class="sec">
+  <div class="wrap">
+    <div class="sh"><h2>Comment <span>on bosse</span></h2></div>
+    <div class="how">
+      <div><span class="hand">d'abord</span><b>Tu m'écris</b><span>Ton projet, ton style, tes couleurs.</span></div>
+      <div><span class="hand">ensuite</span><b>Je chiffre</b><span>Un devis clair, gratuit, avant de commencer.</span></div>
+      <div><span class="hand">puis</span><b>Je dessine</b><span>Tu choisis, tu demandes des retouches.</span></div>
+      <div><span class="hand">enfin</span><b>Tu reçois</b><span>Tes fichiers, prêts à utiliser partout.</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tk-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:36px;align-items:start}
+.tk-wrap .side h2{font-size:clamp(60px,13vw,130px)}
+.tk-wrap .side h2 span{color:var(--pink)}
+.tk-wrap .side p{max-width:36ch;margin:18px 0 0}
+.ticket{background:#fbf7ee;padding:26px 24px;position:relative;transform:rotate(-1deg);box-shadow:0 14px 26px -16px rgba(29,42,140,.5);display:grid;gap:18px;border-top:2px dashed var(--ink);border-bottom:2px dashed var(--ink)}
+.ticket::before{content:"Bon de commande";font:900 30px var(--d);font-stretch:70%;text-transform:uppercase;border-bottom:3px solid var(--ink);padding-bottom:8px}
+.f{display:grid;gap:6px}
+label,.lab{font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+input[type=text],select,textarea{font:400 16px var(--m);color:var(--ink);background:transparent;border:0;border-bottom:1.5px solid var(--ink);border-radius:0;padding:8px 2px;width:100%}
+input[type=text]:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--pink);background:color-mix(in srgb,var(--yel) 22%,transparent)}
+textarea{min-height:80px;resize:vertical;border:1.5px solid var(--ink)}
+.boxes{display:grid;gap:8px}
+.box{display:flex;gap:10px;align-items:center;font-size:15px;cursor:pointer}
+.box input{appearance:none;width:22px;height:22px;border:2px solid var(--ink);margin:0;flex:none;display:grid;place-items:center;cursor:pointer}
+.box input:checked{background:var(--pink);border-color:var(--pink)}
+.box input:checked::after{content:"✗";color:var(--paper);font:900 16px var(--d)}
+.box em{font-style:normal;margin-left:auto;font-size:13px;color:var(--soft)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;border-top:3px double var(--ink);padding-top:12px;gap:10px;flex-wrap:wrap}
+.sum output{font:900 34px var(--d);font-stretch:75%}
+.note{font-size:12px;color:var(--soft);margin:-10px 0 0}
+.ticket .go{border:0;cursor:pointer;justify-self:stretch;text-align:center}
+#result{display:none;gap:10px}
+#result.show{display:grid}
+#copy{font:500 14px var(--m);background:transparent;border:1.5px solid var(--ink);color:var(--ink);padding:10px;cursor:pointer;text-transform:uppercase;letter-spacing:.06em}
+#copy:hover{background:var(--yel)}
+</style>
+<section class="sec" id="ticket">
+  <div class="wrap tk-wrap">
+    <div class="side">
+      <h2>On s'y <span>met&nbsp;?</span></h2>
+      <p>Coche ce qu'il te faut, je te réponds sous 24 h avec un devis gratuit. Envoie ton message par email en un clic, ou copie-le et écris-moi à <a href="mailto:contact@gribo.fr" style="font-weight:500">contact@gribo.fr</a>.</p>
+      <p class="hand" style="font-size:32px;transform:rotate(-3deg);margin-top:22px">promis, je mords pas :)</p>
+    </div>
+    <form class="ticket" id="orderForm">
+      <div class="f"><label for="projet">Nom du projet / commerce</label><input type="text" id="projet" placeholder="Chez Maya" autocomplete="off"></div>
+      <div class="f"><span class="lab">Je veux</span>
+        <div class="boxes">
+          <label class="box"><input type="checkbox" class="svcopt" data-p="20" data-m="0" data-n="Logo"> Logo <em>20 €</em></label>
+          <label class="box"><input type="checkbox" class="svcopt" data-p="15" data-m="0" data-n="Affiche ou flyer"> Affiche / flyer <em>15 €</em></label>
+          <label class="box"><input type="checkbox" class="svcopt" data-p="250" data-m="0" data-n="Site vitrine"> Site vitrine <em>250 €</em></label>
+          <label class="box"><input type="checkbox" class="svcopt" data-p="0" data-m="60" data-n="Visuels réseaux (8 par mois)"> Visuels réseaux <em>60 €/mois</em></label>
+          <label class="box"><input type="checkbox" class="svcopt" data-p="0" data-m="150" data-n="Gestion complète des réseaux"> Gestion réseaux <em>150 €/mois</em></label>
+          <label class="box"><input type="checkbox" class="svcopt" data-p="15" data-m="0" data-n="Montage vidéo"> Montage vidéo <em>15 €</em></label>
+          <label class="box"><input type="checkbox" class="svcopt" data-p="90" data-m="0" data-n="Pack lancement"> Pack lancement <em>90 €</em></label>
+        </div></div>
+      <div class="f"><label for="style">Style</label>
+        <select id="style"><option>Moderne et simple</option><option>Fun et coloré</option><option>Luxe et élégant</option><option>Sportif et fort</option><option>Mignon et doux</option></select></div>
+      <div class="f"><label for="idee">Ton idée</label><textarea id="idee" placeholder="Ce que tu vends, ce que tu veux montrer…"></textarea></div>
+      <div class="sum"><span class="lab">Estimation</span><output id="total" for="projet">—</output></div>
+      <p class="note">Prix final confirmé dans le devis.</p>
+      <button class="go" type="submit">Préparer mon message ↘</button>
+      <div id="result"><label for="msg">Ton message</label><textarea id="msg" readonly></textarea><a class="go" id="mail" href="mailto:contact@gribo.fr" style="text-align:center">Envoyer par email ↘</a><button type="button" id="copy">Copier le message</button><p class="note">Ou écris directement à contact@gribo.fr</p><p class="note hand" id="copied" aria-live="polite" style="font-size:26px;margin:0;color:var(--pink)"></p></div>
+    </form>
+  </div>
+</section>
+
+<style>
+.foot{margin-top:80px;border-top:3px solid var(--ink);padding:18px 0 40px;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.legal{margin-top:24px;text-transform:none;letter-spacing:0;font-size:13px;color:var(--soft);display:block!important}
+.legal summary{cursor:pointer;text-transform:uppercase;letter-spacing:.06em;font-size:12px;color:var(--ink)}
+.legal p{margin:8px 0 0;max-width:70ch}
+.todo{background:var(--yel);color:var(--ink);padding:0 4px}
+</style>
+<footer class="foot">
+  <div class="wrap"><span>Gribo · imprimé nulle part, dessiné ici</span><span>Créations 100 % originales, aucun logo de marque copié</span><a href="mailto:contact@gribo.fr">contact@gribo.fr</a></div>
+  <details class="wrap legal" id="mentions"><summary>Mentions légales</summary>
+    <p><b>Éditeur du site :</b> Gribo, représenté par <span class="todo">[Prénom et nom du responsable légal]</span>. Contact : contact@gribo.fr</p>
+    <p><b>Directeur de la publication :</b> <span class="todo">[Prénom et nom du responsable légal]</span>.</p>
+    <p><b>Hébergeur :</b> Netlify, Inc., San Francisco, Californie, États-Unis. Site : netlify.com</p>
+    <p><b>Nom de domaine :</b> gribo.fr, enregistré chez IONOS.</p>
+    <p><b>Propriété intellectuelle :</b> les créations présentées appartiennent à Gribo ou à ses clients. Toute reproduction sans autorisation est interdite.</p>
+    <p><b>Données personnelles :</b> ce site ne collecte aucune donnée et n'utilise pas de cookies. Les informations envoyées par email servent uniquement à répondre à ta demande de devis et ne sont jamais revendues. Pour les faire supprimer, écris à contact@gribo.fr.</p>
+  </details>
+</footer>
+
+<script>
+(function(){
+  var opts=[].slice.call(document.querySelectorAll('.svcopt')),total=document.getElementById('total');
+  function calc(){
+    var once=0,month=0,n=0;
+    opts.forEach(function(o){if(o.checked){n++;once+=+o.dataset.p;month+=+o.dataset.m}});
+    var t=[];
+    if(once)t.push('dès '+once+' €');
+    if(month)t.push((once?'+ ':'')+month+' €/mois');
+    total.textContent=n?t.join(' '):'—';
+    return n;
+  }
+  opts.forEach(function(o){o.addEventListener('change',calc)});
+  document.getElementById('orderForm').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var g=function(id){return document.getElementById(id).value.trim()};
+    var names=opts.filter(function(o){return o.checked}).map(function(o){return o.dataset.n});
+    var n=calc();
+    document.getElementById('msg').value=['Bonjour Gribo, je voudrais un devis.',
+      'Projet : '+(g('projet')||'à préciser'),
+      'Services : '+(names.length?names.join(', '):'à discuter'),
+      'Style : '+g('style'),
+      'Mon idée : '+(g('idee')||'à discuter'),
+      'Estimation : '+(n?total.textContent:'à définir')].join('\n');
+    document.getElementById('result').classList.add('show');
+    document.getElementById('copied').textContent='';
+    document.getElementById('mail').href='mailto:contact@gribo.fr?subject='+encodeURIComponent('Demande de devis'+(g('projet')?' - '+g('projet'):''))+'&body='+encodeURIComponent(document.getElementById('msg').value);
+  });
+  document.getElementById('copy').addEventListener('click',function(){
+    var m=document.getElementById('msg'),c=document.getElementById('copied');
+    m.focus();m.select();
+    try{navigator.clipboard.writeText(m.value).then(function(){c.textContent='copié ! colle-le dans un email à contact@gribo.fr'},function(){c.textContent='sélectionne et copie à la main'})}
+    catch(e){c.textContent='sélectionne et copie à la main'}
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
